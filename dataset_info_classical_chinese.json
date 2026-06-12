@@ -1,0 +1,10 @@
+﻿{
+    "classical_chinese_lora":  {
+                                   "file_name":  "classical_chinese_lora_sharegpt.json",
+                                   "formatting":  "sharegpt",
+                                   "columns":  {
+                                                   "messages":  "conversations",
+                                                   "system":  "system"
+                                               }
+                               }
+}
